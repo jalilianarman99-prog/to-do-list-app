@@ -1,0 +1,85 @@
+/* استایل کلی صفحه */
+/* .test {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+} */
+body {
+    margin: 0 auto;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff;
+    color: #000;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+
+/* فرم سرچ */
+#search-form input[type="text"] {
+    padding: 8px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+/* لیست آیتم‌ها */
+#to-do-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto;
+    max-width: 500px;
+    margin-bottom: 36px;
+}
+
+.to-do-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+/* دکمه‌های delete */
+.delete-btn {
+    background-color: #4da6ff;
+    color: white;
+    padding: 5px 10px;
+    font-size: 14px;
+    border-radius: 3px;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* دکمه اضافه کردن */
+.add-to-do button {
+    background-color: white;
+    color: #4da6ff;
+    border: 2px solid #4da6ff;
+    padding: 5px 15px;
+    font-size: 14px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+
+}
+
+/* input اضافه کردن */
+.add-to-do input[type="text"] {
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    margin-right: 8px;
+    width: 414px;
+}
+h2{
+    text-align: left;
+}
